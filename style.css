@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: white;
+    color: #555;
+    text-align: center;
+}
+
+.container {
+    width:px;
+    max-width: auto;
+}
+
+.hero1 {
+    padding: 40px;
+}
+
+button {
+    width: 130px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.b1 {
+    background-color: green;
+    color: white;
+    padding: 1px;
+
+}
+
+.b2 {
+    background-color: rgb(138, 84, 245);
+    color: white;
+    padding: 1px;
+}
+
+.hero2 img{
+    width: 600px;
+    max-width: 500px;
+    margin-top: 40px;
+}
+
+.hero2 {
+    display: flex;
+}
+
+.keep {
+    text-align: left;
+    margin: 48px;
+}
+
+.hero3 {
+    display: flex;
+    font-size: small;
+    padding: 20px;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 40px;
+}
+
+.web {
+    display: flex;
+    width: 10px;
+    align-items: center;
+    margin-left: 210px;
+    margin-right: auto;
+    gap: 70px;
+    padding: 30px;
+    
+}
+
+.hero4 {
+    padding: 80px;
+}
+
+footer {
+    height: 120px;
+    display: flex;
+    background: #cfcccf;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.about {
+    display: flex;
+    text-align: left;
+    gap: 20px;
+    padding: 50px;
+}
+
+.footer-logo {
+    display: flex;
+    gap: 0;
+    padding: 20px;
+}
+
+footer img{
+    max-height: 40px;
+    width: auto;
+    padding: 50px;
+}
